@@ -20,7 +20,7 @@ I enjoy taking ideas from problem statement to implementation—designing APIs, 
 - [Secure API Gateway](https://github.com/NehaShekhawat30/secure-api-gateway) — API security concepts including authentication, request controls, and audit-oriented design.
 - [Fake Review Analyzer](https://github.com/NehaShekhawat30/Fake-Review-Analyzer) — Review classification using machine-learning techniques, with OCR and a Streamlit interface.
 - [RetailIQ Dashboard](https://github.com/NehaShekhawat30/retailiq-dashboard) — Retail data exploration and dashboarding using a dataset of 9,994+ records.
-- [Security Log Analyzer](https://github.com/NehaShekhawat30/security-log-analyzer) — Flask-based log parsing and threat classification, with parser regression tests and GitHub Actions CI.
+- [Security Log Analyzer](https://github.com/NehaShekhawat30/security-log-analyzer) — Flask-based security monitoring tool with multi-event incident correlation, MITRE ATT&CK technique mapping, explainable risk scoring, evidence-linked findings, and automated regression tests.
 
 ## Open-source work
 
